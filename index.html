@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const savedScheme = localStorage.getItem('color-scheme');
+      if (savedScheme === 'light' || savedScheme === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch {}
+  </script>
+  <title>Kiran Babu P (KBP) — Business Consultant, Serial Entrepreneur &amp; TEDx Speaker</title>
+  <meta name="description" content="Official portfolio of Kiran Babu P (KBP) — business consultant, serial entrepreneur, TEDx speaker, Six Sigma Black Belt, and founder of ABFY, Business Plate, Nooks &amp; Cameras, Idea Box, and AGAP Design &amp; VFX Studios.">
+  <link rel="canonical" href="https://iamkbp.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kiran Babu P (KBP)">
+  <meta property="og:title" content="Kiran Babu P (KBP) — Business Consultant, Serial Entrepreneur &amp; TEDx Speaker">
+  <meta property="og:description" content="Nearly 25 years across corporate leadership and entrepreneurship. Founder of ABFY, Business Plate, Nooks &amp; Cameras, AGAP Design &amp; VFX Studios, and Idea Box.">
+  <meta property="og:url" content="https://iamkbp.com/">
+  <meta property="og:image" content="https://iamkbp.com/assets/kbp-portrait.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kiran Babu P (KBP) — Business Consultant &amp; Serial Entrepreneur">
+  <meta name="twitter:description" content="Business consultancy, franchise development, Six Sigma process streamlining, and venture building across Hyderabad &amp; Visakhapatnam.">
+  <meta name="twitter:image" content="https://iamkbp.com/assets/kbp-portrait.jpg">
+  <meta name="theme-color" content="#faf8f5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0f17" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="./assets/favicon.jpg">
+  <link rel="apple-touch-icon" href="./assets/favicon.jpg">
+  <link rel="manifest" href="./site.webmanifest">
+  <link rel="preload" as="image" href="./assets/hero-kbp-face.webp" type="image/webp" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Kiran Babu P",
+      "alternateName": "KBP",
+      "jobTitle": "Business Consultant & Serial Entrepreneur",
+      "url": "https://iamkbp.com/",
+      "email": "mailto:info@iamkbp.com",
+      "telephone": "+91-90521-97789",
+      "description": "Business consultant, serial entrepreneur, TEDx speaker, and Six Sigma Black Belt with nearly 25 years of experience across corporate leadership and venture building.",
+      "address": [
+        { "@type": "PostalAddress", "addressLocality": "Visakhapatnam", "addressCountry": "IN" },
+        { "@type": "PostalAddress", "addressLocality": "Hyderabad", "addressCountry": "IN" }
+      ],
+      "knowsAbout": [
+        "Business Consultancy",
+        "Franchise Development",
+        "Six Sigma Process Streamlining",
+        "Management Consulting",
+        "Concept Design"
+      ],
+      "founder": [
+        { "@type": "Organization", "name": "ABFY - A Business For You", "url": "https://abfyglobal.com/" },
+        { "@type": "Organization", "name": "Business Plate", "url": "https://businessplate.com/" },
+        { "@type": "Organization", "name": "Nooks & Cameras", "url": "https://nooksandcameras.com/" },
+        { "@type": "Organization", "name": "AGAP Design & VFX Studios" },
+        { "@type": "Organization", "name": "Idea Box" }
+      ]
+    }
+  </script>
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Sticky Architectural Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-mark">
+        <span class="brand-monogram" aria-hidden="true">KBP</span>
+        <span class="brand-text">
+          <span class="brand-name">Kiran Babu P</span>
+          <span class="brand-role">Serial Entrepreneur &amp; Consultant</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#portfolio">Ventures</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#philosophy">Philosophy</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="theme-toggle-btn" class="theme-toggle">
+          <span class="theme-option theme-option--to-dark">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <span class="visually-hidden">Switch to dark theme</span>
+          </span>
+          <span class="theme-option theme-option--to-light">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            <span class="visually-hidden">Switch to light theme</span>
+          </span>
+        </button>
+        <a href="#contact" class="btn btn-primary header-cta">Let&rsquo;s Talk</a>
+        <button type="button" id="menu-open-btn" class="menu-toggle" command="show-modal" commandfor="mobile-nav-dialog" aria-label="Open navigation menu" aria-controls="mobile-nav-dialog">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress-bar" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+    <!-- Section 1: Hero -->
+    <section id="home" class="hero-section" tabindex="-1">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-location-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Visakhapatnam &amp; Hyderabad &middot; Nearly 25 Years of Impact</span>
+            </div>
+
+            <p class="hero-motto">
+              A <strong>HEART</strong> of cheese, <strong>NERVES</strong> of steel, <strong>MIND</strong> like an inquisitive kid, <strong>WILL</strong> like a mountain.
+            </p>
+
+            <h1 class="hero-title">
+              Hi, I&rsquo;m <span class="accent-name">Kiran Babu P</span>
+            </h1>
+
+            <p class="hero-lead">
+              I specialize in establishing innovative business ideas, helping aspiring entrepreneurs achieve growth, and providing strategic guidance for long-term success across competitive markets.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#contact" class="btn btn-primary">
+                <span>Want to Explore More?</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a href="#portfolio" class="btn btn-secondary">Explore My Ventures</a>
+            </div>
+
+            <div class="hero-email-row" aria-label="Direct email addresses">
+              <div class="email-chip">
+                <a href="mailto:info@iamkbp.com">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                  info@iamkbp.com
+                </a>
+                <button type="button" class="copy-btn" data-copy="info@iamkbp.com" aria-label="Copy info@iamkbp.com">Copy</button>
+              </div>
+
+              <div class="email-chip">
+                <a href="mailto:iamkbp001@gmail.com">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                  iamkbp001@gmail.com
+                </a>
+                <button type="button" class="copy-btn" data-copy="iamkbp001@gmail.com" aria-label="Copy iamkbp001@gmail.com">Copy</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-art-stage">
+              <span class="hero-stage-tag" aria-hidden="true">EST. 25+ YRS &middot; KBP</span>
+              <picture>
+                <source srcset="./assets/hero-kbp-face.webp" type="image/webp">
+                <img
+                  src="./assets/hero-kbp-face.png"
+                  alt="Monochrome portrait illustration of Kiran Babu P alongside vertical KBP typography"
+                  width="956"
+                  height="1428"
+                  fetchpriority="high"
+                  loading="eager"
+                >
+              </picture>
+              <div class="hero-credential-badge">
+                <span class="badge-kicker">Credentials</span>
+                <span class="badge-title">TEDx Speaker &amp; Six Sigma Black Belt</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Executive Credibility Strip -->
+        <div class="metrics-strip">
+          <div class="metric-card">
+            <span class="metric-value">~25 Years</span>
+            <span class="metric-label">Leadership Experience</span>
+            <span class="metric-detail">15 yrs corporate &middot; 11 yrs entrepreneurship</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">15+</span>
+            <span class="metric-label">Business Streams</span>
+            <span class="metric-detail">Cross-industry research &amp; consulting</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">5 Ventures</span>
+            <span class="metric-label">Founded by KBP</span>
+            <span class="metric-detail">TV franchising, media, VFX &amp; ideation</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">Six Sigma</span>
+            <span class="metric-label">Black Belt &amp; TEDx</span>
+            <span class="metric-detail">Process efficiency &amp; keynote speaker</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: About Me -->
+    <section id="about" class="about-section" tabindex="-1">
+      <div class="about-rail-watermark" aria-hidden="true">ABOUT KBP</div>
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-gallery">
+            <figure class="photo-frame photo-frame--portrait reveal-on-scroll">
+              <picture>
+                <source srcset="./assets/kbp-portrait.webp" type="image/webp">
+                <img
+                  src="./assets/kbp-portrait.jpg"
+                  alt="Studio portrait of Kiran Babu P wearing a black suit"
+                  width="768"
+                  height="1150"
+                  loading="lazy"
+                >
+              </picture>
+              <figcaption>
+                <span>Kiran Babu P (KBP)</span>
+                <span class="photo-tag">Founder &amp; Consultant</span>
+              </figcaption>
+            </figure>
+
+            <figure class="photo-frame photo-frame--tedx reveal-on-scroll">
+              <picture>
+                <source srcset="./assets/kbp-tedx.webp" type="image/webp">
+                <img
+                  src="./assets/kbp-tedx.jpg"
+                  alt="Kiran Babu P speaking on the TEDx stage"
+                  width="1200"
+                  height="851"
+                  loading="lazy"
+                >
+              </picture>
+              <figcaption>
+                <span>Keynote Speaker</span>
+                <span class="photo-tag">TEDx Stage</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="about-narrative reveal-on-scroll">
+            <p class="eyebrow eyebrow--on-dark">01 / About Me</p>
+            <h2 class="section-heading section-heading--on-dark">Welcome to my Business World</h2>
+
+            <p>
+              With nearly 25 years of rich experience, I have embraced my journey as a business consultant and a serial entrepreneur. As the Founder of <strong>&ldquo;ABFY &mdash; A Business For You,&rdquo;</strong> India&rsquo;s first television show offering franchises and dealerships, I have sought to create growth opportunities for aspiring entrepreneurs in the most economical and appealing manner. I also founded <strong>&ldquo;Business Plate,&rdquo;</strong> a distinctive company that helps aspiring entrepreneurs enter the business world with minimal funds and risk through group investments in franchises and dealerships. <strong>&ldquo;Nooks &amp; Cameras&rdquo;</strong> is an exclusive indoor shooting destination in Hyderabad, established to support indoor shootings for interviews, movies, podcasts, and green-mat VFX setups. <strong>&ldquo;AGAP Design Studios&rdquo;</strong> is another venture established with an intent to provide state-of-the-art graphics and VFX for movies, advertisements, and other media.
+            </p>
+
+            <div class="journey-highlights">
+              <div class="journey-card">
+                <div class="journey-years">15 Years</div>
+                <h3 class="journey-title">Corporate World</h3>
+                <p class="journey-desc">Deep operational grounding in Six Sigma Black Belt process management, analytics, and high-performing teams.</p>
+              </div>
+              <div class="journey-card">
+                <div class="journey-years">11 Years</div>
+                <h3 class="journey-title">Entrepreneurship Universe</h3>
+                <p class="journey-desc">Hands-on venture building across television, franchising, studio production, visual effects, and strategic advisory.</p>
+              </div>
+            </div>
+
+            <p>
+              As a business consultant, I help businessmen and entrepreneurs grow, expand, and flourish in both new and existing streams of business. My expertise in market research, analytics, and concept designing allows me to assist clients in generating innovative ways to express their businesses. Having been involved in over 15 business streams, I possess the ability to analyze critical issues, work with people at various levels, and create win-win situations for businesses. <strong>A TEDx speaker and a Six Sigma Black Belt with 15 years of experience in the corporate world and 11 years in the entrepreneurship universe</strong>, I have developed a strong track record in process management, business improvement, team performance enhancement through technology solutions, and delivering excellent service.
+            </p>
+
+            <p>
+              Reach out to me if you wish to become an entrepreneur, want to grow your business, or are looking for interesting and unique ideas to pursue. <strong>We can always catch up for a quick conversation if you are looking to expand your business strategically or streamline and improve processes in your existing business to save time, money, and effort.</strong>
+            </p>
+
+            <a href="#contact" class="btn btn-primary">
+              <span>Excited? Let&rsquo;s Talk</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Ventures & Portfolio -->
+    <section id="portfolio" class="portfolio-section" tabindex="-1">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="eyebrow">02 / My Portfolio</p>
+            <h2 class="section-heading">Ventures Founded by KBP</h2>
+          </div>
+          <p class="section-intro">
+            KBP has founded innovative ventures across franchising, group investment, indoor production studios, visual effects, and venture ideation &mdash; empowering entrepreneurs and businesses to launch and scale with confidence.
+          </p>
+        </div>
+
+        <ul class="ventures-grid" role="list">
+          <li class="venture-card venture-card--featured reveal-on-scroll">
+            <div>
+              <div class="venture-top">
+                <div class="venture-emblem-group">
+                  <span class="venture-emblem" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="17 2 12 7 7 2"/></svg>
+                  </span>
+                  <span class="venture-index">01</span>
+                </div>
+                <span class="venture-tag">Television &amp; Franchising</span>
+              </div>
+              <h3 class="venture-name">ABFY &mdash; A Business For You</h3>
+              <p class="venture-desc">
+                India&rsquo;s first television show offering franchises and dealerships, creating growth opportunities for aspiring entrepreneurs in the most economical and appealing manner.
+              </p>
+            </div>
+            <div class="venture-actions">
+              <a href="https://abfyglobal.com/" target="_blank" rel="noopener noreferrer" class="venture-link">
+                Visit Website
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <button type="button" class="venture-details-btn" data-venture="abfy">View Overview</button>
+            </div>
+          </li>
+
+          <li class="venture-card venture-card--wide reveal-on-scroll">
+            <div>
+              <div class="venture-top">
+                <div class="venture-emblem-group">
+                  <span class="venture-emblem" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="5"/><circle cx="15" cy="15" r="5"/></svg>
+                  </span>
+                  <span class="venture-index">02</span>
+                </div>
+                <span class="venture-tag">Group Investments</span>
+              </div>
+              <h3 class="venture-name">Business Plate</h3>
+              <p class="venture-desc">
+                A distinctive company helping aspiring entrepreneurs enter the business world with minimal funds and risk through group investments in franchises and dealerships.
+              </p>
+            </div>
+            <div class="venture-actions">
+              <a href="https://businessplate.com/" target="_blank" rel="noopener noreferrer" class="venture-link">
+                Visit Website
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <button type="button" class="venture-details-btn" data-venture="business-plate">View Overview</button>
+            </div>
+          </li>
+
+          <li class="venture-card reveal-on-scroll">
+            <div>
+              <div class="venture-top">
+                <div class="venture-emblem-group">
+                  <span class="venture-emblem" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+                  </span>
+                  <span class="venture-index">03</span>
+                </div>
+                <span class="venture-tag">Media Studio &middot; Hyderabad</span>
+              </div>
+              <h3 class="venture-name">Nooks &amp; Cameras</h3>
+              <p class="venture-desc">
+                An exclusive indoor shooting destination in Hyderabad built for interviews, movies, podcasts, and green-mat setups for VFX productions.
+              </p>
+            </div>
+            <div class="venture-actions">
+              <a href="https://nooksandcameras.com/" target="_blank" rel="noopener noreferrer" class="venture-link">
+                Visit Website
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <button type="button" class="venture-details-btn" data-venture="nooks-cameras">View Overview</button>
+            </div>
+          </li>
+
+          <li class="venture-card reveal-on-scroll">
+            <div>
+              <div class="venture-top">
+                <div class="venture-emblem-group">
+                  <span class="venture-emblem" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                  </span>
+                  <span class="venture-index">04</span>
+                </div>
+                <span class="venture-tag">Graphics &amp; VFX</span>
+              </div>
+              <h3 class="venture-name">AGAP Design &amp; VFX Studios</h3>
+              <p class="venture-desc">
+                Established to deliver state-of-the-art graphics and visual effects for movies, advertisements, and modern digital media.
+              </p>
+            </div>
+            <div class="venture-actions">
+              <button type="button" class="venture-details-btn" data-venture="agap">View Overview</button>
+            </div>
+          </li>
+
+          <li class="venture-card reveal-on-scroll">
+            <div>
+              <div class="venture-top">
+                <div class="venture-emblem-group">
+                  <span class="venture-emblem" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+                  </span>
+                  <span class="venture-index">05</span>
+                </div>
+                <span class="venture-tag">Concept Design</span>
+              </div>
+              <h3 class="venture-name">Idea Box</h3>
+              <p class="venture-desc">
+                An innovation hub dedicated to generating unique, research-backed business concepts for aspiring founders and expanding organizations.
+              </p>
+            </div>
+            <div class="venture-actions">
+              <button type="button" class="venture-details-btn" data-venture="idea-box">View Overview</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Section 4: Services -->
+    <section id="services" class="services-section" tabindex="-1">
+      <div class="container">
+        <div class="services-top">
+          <div>
+            <p class="eyebrow">03 / What You Get?</p>
+            <h2 class="section-heading">My Services</h2>
+            <p class="section-intro">
+              I provide expert business consultancy, creative business ideas, streamlining business processes, saving time, effort and money for companies, franchise development, and management consulting &mdash; helping entrepreneurs establish, grow, and optimize for long-term success.
+            </p>
+          </div>
+          <div class="services-stamp-wrap">
+            <picture>
+              <source srcset="./assets/kbp-stamp.webp" type="image/webp">
+              <img
+                src="./assets/kbp-stamp.png"
+                alt=""
+                class="kbp-stamp"
+                width="400"
+                height="400"
+                loading="lazy"
+              >
+            </picture>
+          </div>
+        </div>
+
+        <ul class="services-grid" role="list">
+          <li class="service-card reveal-on-scroll">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+              </span>
+              <span class="service-num">01</span>
+            </div>
+            <h3>Business Consultancy</h3>
+            <p>Strategic guidance to help entrepreneurs and business owners grow, expand, and thrive across both new and established business streams.</p>
+          </li>
+
+          <li class="service-card reveal-on-scroll">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+              </span>
+              <span class="service-num">02</span>
+            </div>
+            <h3>Creative Business Ideas</h3>
+            <p>Market research, analytics, and concept designing that uncover differentiated, commercially viable ways to build and express your venture.</p>
+          </li>
+
+          <li class="service-card reveal-on-scroll">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              </span>
+              <span class="service-num">03</span>
+            </div>
+            <h3>Process Streamlining</h3>
+            <p>Six Sigma Black Belt rigor applied to diagnose bottlenecks, redesign workflows, and elevate operational consistency across teams.</p>
+          </li>
+
+          <li class="service-card reveal-on-scroll">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
+              </span>
+              <span class="service-num">04</span>
+            </div>
+            <h3>Time, Effort &amp; Cost Savings</h3>
+            <p>Practical operational and technology interventions tailored to eliminate waste and measurably save time, money, and executive effort.</p>
+          </li>
+
+          <li class="service-card reveal-on-scroll">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+              </span>
+              <span class="service-num">05</span>
+            </div>
+            <h3>Franchise Development</h3>
+            <p>End-to-end franchise, dealership, and group-investment structuring informed by years of scaling real-world franchise ecosystems.</p>
+          </li>
+
+          <li class="service-card reveal-on-scroll">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
+              <span class="service-num">06</span>
+            </div>
+            <h3>Management Consulting</h3>
+            <p>Hands-on leadership advisory focused on team performance enhancement, stakeholder alignment, and win-win business outcomes.</p>
+          </li>
+        </ul>
+
+        <div class="services-cta-bar reveal-on-scroll">
+          <p>Looking to launch a unique business idea, scale through franchising, or streamline your existing operations?</p>
+          <a href="#contact" class="btn btn-primary">
+            <span>Interested? Let&rsquo;s Talk</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Philosophy / Quote -->
+    <section id="philosophy" class="philosophy-section" tabindex="-1">
+      <div class="container">
+        <figure class="quote-figure reveal-on-scroll">
+          <p class="eyebrow quote-eyebrow">Leadership Philosophy</p>
+          <div class="quote-glyph" aria-hidden="true">&ldquo;</div>
+          <blockquote>
+            <p>
+              In my experience, great businesses aren&rsquo;t built on ideas alone. It&rsquo;s the courage to take action and the vision to lead that truly sets successful ventures apart. I believe in empowering entrepreneurs to turn their ideas into reality by guiding them through strategic decisions and innovative approaches for long-term growth and success.
+            </p>
+          </blockquote>
+          <figcaption>
+            <picture>
+              <source srcset="./assets/kbp-portrait.webp" type="image/webp">
+              <img
+                src="./assets/kbp-portrait.jpg"
+                alt=""
+                class="quote-avatar"
+                width="52"
+                height="52"
+                loading="lazy"
+              >
+            </picture>
+            <div class="quote-author-meta">
+              <span class="quote-author-name">Kiran Babu P (KBP)</span>
+              <span class="quote-author-role">Serial Entrepreneur &middot; TEDx Speaker &middot; Six Sigma Black Belt</span>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section 6: Contact -->
+    <section id="contact" class="contact-section" tabindex="-1">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <p class="eyebrow eyebrow--on-dark">04 / Contact Me</p>
+            <h2 class="section-heading section-heading--on-dark">Let&rsquo;s work together indeed!</h2>
+            <p class="contact-intro">
+              Let&rsquo;s work together to transform your business vision into reality, fostering growth, innovation, and long-lasting success with expert guidance.
+            </p>
+
+            <ul class="contact-channels" role="list">
+              <li class="channel-card">
+                <a href="tel:+919052197789" class="channel-main">
+                  <span class="channel-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.24 1.01l-2.21 2.2z"/></svg>
+                  </span>
+                  <span class="channel-meta">
+                    <span class="channel-label">Call Now</span>
+                    <span class="channel-value">+91 90521 97789</span>
+                  </span>
+                </a>
+              </li>
+
+              <li class="channel-card">
+                <a href="https://wa.me/919052197789" target="_blank" rel="noopener noreferrer" class="channel-main">
+                  <span class="channel-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 00-8.57 14.87L2 22l5.28-1.39A9.92 9.92 0 1012.04 2zm5.79 14.01c-.24.68-1.41 1.3-1.95 1.38-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.62-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.33.02.53-.1.2-.15.32-.3.5-.15.18-.31.4-.44.54-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.1 1.33 2.4 1.48.3.15.48.13.66-.07.18-.2.75-.88.95-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.17 1.4z"/></svg>
+                  </span>
+                  <span class="channel-meta">
+                    <span class="channel-label">WhatsApp</span>
+                    <span class="channel-value">+91 90521 97789</span>
+                  </span>
+                </a>
+              </li>
+
+              <li class="channel-card">
+                <a href="mailto:info@iamkbp.com" class="channel-main">
+                  <span class="channel-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                  </span>
+                  <span class="channel-meta">
+                    <span class="channel-label">Primary Email</span>
+                    <span class="channel-value">info@iamkbp.com</span>
+                  </span>
+                </a>
+                <button type="button" class="copy-btn copy-btn--dark" data-copy="info@iamkbp.com" aria-label="Copy info@iamkbp.com">Copy</button>
+              </li>
+
+              <li class="channel-card">
+                <a href="mailto:iamkbp001@gmail.com" class="channel-main">
+                  <span class="channel-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                  </span>
+                  <span class="channel-meta">
+                    <span class="channel-label">Direct Email</span>
+                    <span class="channel-value">iamkbp001@gmail.com</span>
+                  </span>
+                </a>
+                <button type="button" class="copy-btn copy-btn--dark" data-copy="iamkbp001@gmail.com" aria-label="Copy iamkbp001@gmail.com">Copy</button>
+              </li>
+
+              <li class="channel-card">
+                <div class="channel-main">
+                  <span class="channel-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1114.5 9 2.5 2.5 0 0112 11.5z"/></svg>
+                  </span>
+                  <div class="channel-meta">
+                    <span class="channel-label">Reach Me</span>
+                    <span class="channel-value">Visakhapatnam | Hyderabad</span>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Working Accessible Contact Form -->
+          <div class="contact-form-card">
+            <h3 id="contact-form-heading" class="form-card-title">Start a Conversation</h3>
+            <p class="form-card-sub">Tell me about your venture, consulting needs, or business idea.</p>
+
+            <form id="kbp-contact-form" aria-labelledby="contact-form-heading" method="post" action="mailto:info@iamkbp.com" data-endpoint="" novalidate>
+              <input type="text" name="website" class="visually-hidden" tabindex="-1" aria-hidden="true" autocomplete="off">
+              <div class="form-group">
+                <label for="contact-name">Full Name <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  id="contact-name"
+                  name="name"
+                  type="text"
+                  required
+                  minlength="2"
+                  autocomplete="name"
+                  enterkeyhint="next"
+                  data-error="name-error"
+                >
+                <div id="name-error" class="error-msg">Error: Please enter your full name (at least 2 characters).</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email Address <span class="required-mark" aria-hidden="true">*</span></label>
+                <span id="email-hint" class="field-hint">Format: you@example.com</span>
+                <input
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  inputmode="email"
+                  required
+                  autocomplete="email"
+                  autocorrect="off"
+                  autocapitalize="none"
+                  spellcheck="false"
+                  enterkeyhint="next"
+                  aria-describedby="email-hint"
+                  data-error="email-error"
+                >
+                <div id="email-error" class="error-msg">Error: Enter a valid email address in the format you@example.com.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-phone">Phone or WhatsApp (Optional)</label>
+                <span id="phone-hint" class="field-hint">Include country code if outside India, e.g. +91 98765 43210</span>
+                <input
+                  id="contact-phone"
+                  name="phone"
+                  type="tel"
+                  inputmode="tel"
+                  autocomplete="tel"
+                  enterkeyhint="next"
+                  aria-describedby="phone-hint"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="contact-topic">How can KBP help you? <span class="required-mark" aria-hidden="true">*</span></label>
+                <select id="contact-topic" name="topic" required data-error="topic-error">
+                  <option value="Business Consultancy">Business Consultancy &amp; Expansion</option>
+                  <option value="Franchise Development">Franchise &amp; Dealership Development</option>
+                  <option value="Process Streamlining">Process Streamlining (Six Sigma)</option>
+                  <option value="New Business Ideas">Creative Business Ideas &amp; Concept Design</option>
+                  <option value="Venture Partnership">Venture Partnership (ABFY / Business Plate / Studios)</option>
+                  <option value="Speaking & Media">TEDx / Keynote Speaking &amp; Media</option>
+                </select>
+                <div id="topic-error" class="error-msg">Error: Please choose a topic for your inquiry.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Your Message <span class="required-mark" aria-hidden="true">*</span></label>
+                <span id="message-hint" class="field-hint">Share your current business stage or goals in a few lines.</span>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  required
+                  minlength="10"
+                  enterkeyhint="done"
+                  aria-describedby="message-hint"
+                  data-error="message-error"
+                ></textarea>
+                <div id="message-error" class="error-msg">Error: Please share a brief message (at least 10 characters).</div>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-primary">Send Inquiry to KBP</button>
+              </div>
+            </form>
+
+            <div id="form-confirmation" class="form-confirmation" tabindex="-1" hidden>
+              <h3>Inquiry Ready to Send</h3>
+              <p id="confirm-summary"></p>
+              <div class="confirmation-actions">
+                <a id="confirm-whatsapp" href="https://wa.me/919052197789" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Send via WhatsApp</a>
+                <a id="confirm-email" href="mailto:info@iamkbp.com" class="btn btn-secondary">Open in Email Client</a>
+                <button type="button" id="reset-form-btn" class="btn btn-secondary">Send Another</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="brand-mark footer-brand">
+          <span class="brand-monogram" aria-hidden="true">KBP</span>
+          <span class="brand-text">
+            <span class="brand-name">Kiran Babu P</span>
+            <span class="brand-role">Visakhapatnam &middot; Hyderabad</span>
+          </span>
+        </a>
+
+        <nav aria-label="Footer">
+          <ul class="footer-nav">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Ventures</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; All Rights Reserved by <strong>Mr. KBP</strong></p>
+        <p><a href="#home">Back to top &uarr;</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Venture Overview Modal Dialog (Native <dialog> with closedby="any") -->
+  <dialog id="venture-dialog" closedby="any" aria-labelledby="vd-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <div>
+          <span id="vd-tag" class="venture-tag"></span>
+          <h1 id="vd-title" class="dialog-title">Venture Overview</h1>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="dialog-close-btn" aria-label="Close venture overview">&times;</button>
+        </form>
+      </div>
+      <div class="dialog-body">
+        <p id="vd-summary"></p>
+        <ul id="vd-highlights" class="dialog-highlights" role="list"></ul>
+      </div>
+      <div class="dialog-footer">
+        <a id="vd-external" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Visit Website</a>
+        <button type="button" id="vd-inquire" class="btn btn-secondary">Inquire About This Venture</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Mobile Navigation Drawer Dialog -->
+  <dialog id="mobile-nav-dialog" class="mobile-nav-dialog" closedby="any" aria-labelledby="mobile-nav-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <h1 id="mobile-nav-title" class="dialog-title">Navigation</h1>
+        <form method="dialog">
+          <button type="submit" class="dialog-close-btn" aria-label="Close navigation menu">&times;</button>
+        </form>
+      </div>
+      <nav aria-label="Mobile">
+        <ul class="mobile-nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#portfolio">Ventures &amp; Portfolio</a></li>
+          <li><a href="#services">My Services</a></li>
+          <li><a href="#philosophy">Philosophy</a></li>
+          <li><a href="#contact">Contact Me</a></li>
+        </ul>
+      </nav>
+    </div>
+  </dialog>
+</body>
+</html>

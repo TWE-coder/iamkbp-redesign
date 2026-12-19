@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const savedScheme = localStorage.getItem('color-scheme');
+      if (savedScheme === 'light' || savedScheme === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch {}
+  </script>
+  <title>Page Not Found — Kiran Babu P (KBP)</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="./assets/favicon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter+Tight:wght@400;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./" class="brand-mark">
+        <span class="brand-monogram" aria-hidden="true">KBP</span>
+        <span class="brand-text">
+          <span class="brand-name">Kiran Babu P</span>
+          <span class="brand-role">Serial Entrepreneur &amp; Consultant</span>
+        </span>
+      </a>
+      <a href="./#contact" class="btn btn-primary header-cta">Let&rsquo;s Talk</a>
+    </div>
+  </header>
+
+  <main class="hero-section">
+    <div class="container">
+      <p class="eyebrow">404 / Page Not Found</p>
+      <h1 class="hero-title">This page doesn&rsquo;t exist.</h1>
+      <p class="hero-lead">
+        The link you followed may be outdated or moved during the redesign of iamkbp.com. Head back to the main portfolio or reach out directly.
+      </p>
+      <div class="hero-cta-row">
+        <a href="./" class="btn btn-primary">Return to Homepage</a>
+        <a href="./#contact" class="btn btn-secondary">Contact Kiran Babu P</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
